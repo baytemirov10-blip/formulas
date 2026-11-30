@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a0a0f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<title>Формулы 7–11 класс</title>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>window.MathJax={tex:{inlineMath:[['$','$']],displayMath:[['\\[','\\]']]},svg:{fontCache:'global'}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#0a0a0f;--card:#1e1b4b;--p1:#7c3aed;--p2:#a855f7;--tx:#ece9ff;--mut:#9a95c9}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%;touch-action:manipulation;margin:0;background:var(--bg);color:var(--tx);font-family:Manrope,system-ui,sans-serif;min-height:100vh;
+background-image:radial-gradient(60rem 30rem at 15% -10%,rgba(124,58,237,.28),transparent 60%),radial-gradient(50rem 30rem at 100% 10%,rgba(168,85,247,.16),transparent 60%);background-attachment:fixed}
+.glass{background:rgba(30,27,75,.55);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(168,85,247,.2);border-radius:18px;transition:transform .25s,box-shadow .25s,border-color .25s}
+.glass:hover{transform:translateY(-3px);border-color:rgba(168,85,247,.7);box-shadow:0 0 28px rgba(124,58,237,.45)}
+.tab{white-space:nowrap;flex:none;min-height:44px;padding:.55rem 1.1rem;border-radius:999px;border:1px solid rgba(168,85,247,.25);color:var(--mut);background:rgba(30,27,75,.4);font-weight:700;cursor:pointer;transition:all .2s}
+.tab:hover{color:#fff;border-color:var(--p2)}
+.tab.on{background:linear-gradient(135deg,var(--p1),var(--p2));color:#fff;border-color:transparent;box-shadow:0 0 22px rgba(168,85,247,.55)}
+.fbox{background:rgba(10,10,15,.55);border:1px dashed rgba(168,85,247,.35);border-radius:12px;padding:.9rem .6rem;text-align:center;overflow-x:auto;cursor:pointer;font-size:1.12rem;transition:background .2s}
+.fbox:hover{background:rgba(124,58,237,.18)}
+mjx-container{color:var(--tx);margin:.15rem 0!important}
+.cp{border:0;border-radius:10px;min-height:44px;padding:.6rem 1.1rem;font-weight:700;font-size:.8rem;color:#fff;background:var(--p1);cursor:pointer;transition:all .2s}
+.cp:hover{background:var(--p2);box-shadow:0 0 16px rgba(168,85,247,.7)}
+.cp.ok{background:#16a34a}
+.tag{font-size:.72rem;font-weight:700;color:var(--p2);border:1px solid rgba(168,85,247,.4);padding:.1rem .55rem;border-radius:999px}
+input:focus,.tab:focus-visible,.cp:focus-visible,.fbox:focus-visible{outline:2px solid var(--p2);outline-offset:2px}
+.hid{display:none!important}
+#tabs{scrollbar-width:none}#tabs::-webkit-scrollbar{display:none}
+.fbox{-webkit-overflow-scrolling:touch;user-select:none;-webkit-user-select:none}
+@media (hover:none){.glass:hover{transform:none;box-shadow:none;border-color:rgba(168,85,247,.2)}}
+.badge{display:inline-flex;flex-direction:column;align-items:flex-end;line-height:1.15;padding:.5rem .95rem;border-radius:14px;background:rgba(30,27,75,.55);border:1px solid rgba(168,85,247,.5);box-shadow:0 0 22px rgba(124,58,237,.45)}
+.badge small{font-size:.7rem;color:var(--mut);font-weight:600}
+.badge b{font-size:1.1rem;font-weight:800;background:linear-gradient(90deg,#c4b5fd,#a855f7);-webkit-background-clip:text;background-clip:text;color:transparent}
+#bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;margin:0 -1rem 1rem;padding:.6rem 1rem .4rem;background:rgba(10,10,15,.85);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+@media (max-width:640px){.fbox{font-size:1.25rem}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main class="max-w-6xl mx-auto px-4 py-5 sm:py-12">
+  <header class="mb-4 flex flex-wrap items-center justify-between gap-x-6 gap-y-3"><div>
+    <h1 class="text-2xl sm:text-5xl font-extrabold tracking-tight">Формулы <span style="color:var(--p2)">7–11 класс</span></h1>
+    <p class="mt-2 text-[color:var(--mut)]">Нажмите на формулу, чтобы скопировать. Добавьте сайт на главный экран телефона, чтобы открывать его в один тап.</p>
+  </div>
+    <div class="badge"><small>prod by</small><b>Dias Hardware</b></div>
+  </header>
+
+  <div id="bar"><div class="glass p-2 mb-3" style="border-radius:16px">
+    <input id="q" type="search" placeholder="Поиск: дискриминант, площадь круга, закон Ома…" autocomplete="off"
+      class="w-full bg-transparent px-4 py-3 text-base placeholder-[#7d78b0] outline-none">
+  </div>
+
+  <nav id="tabs" class="flex gap-2 overflow-x-auto pb-1 sm:flex-wrap" aria-label="Предметы">
+    <button class="tab on" data-s="all">Все</button>
+    <button class="tab" data-s="a">Алгебра</button>
+    <button class="tab" data-s="g">Геометрия</button>
+    <button class="tab" data-s="p">Физика</button>
+    <button class="tab" data-s="i">Информатика</button>
+  </nav></div>
+
+  <section id="grid" class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3"></section>
+  <p id="empty" class="hid text-center text-[color:var(--mut)] py-16">Ничего не найдено. Попробуйте другое слово, например «площадь» или «сила».</p>
+</main>
+<div class="pb-8"></div>
+
+<script>
+const r=String.raw;
+const S={a:'Алгебра',g:'Геометрия',p:'Физика',i:'Информатика'};
+const D=[
+// Алгебра
+['a','Квадрат суммы и разности',r`(a\pm b)^2=a^2\pm2ab+b^2`,'$a,\\ b$ — любые числа или выражения','фсу сокращенное умножение'],
+['a','Разность квадратов',r`a^2-b^2=(a-b)(a+b)`,'$a,\\ b$ — любые числа или выражения','фсу'],
+['a','Куб суммы и разности',r`(a\pm b)^3=a^3\pm3a^2b+3ab^2\pm b^3`,'$a,\\ b$ — любые числа или выражения','фсу'],
+['a','Сумма и разность кубов',r`a^3\pm b^3=(a\pm b)(a^2\mp ab+b^2)`,'$a,\\ b$ — любые числа или выражения','фсу'],
+['a','Квадратное уравнение',r`ax^2+bx+c=0,\quad a\ne0`,'$a,\\ b$ — коэффициенты, $c$ — свободный член, $x$ — неизвестное','квадратное уравнение'],
+['a','Дискриминант',r`D=b^2-4ac`,'$D>0$ — два корня, $D=0$ — один, $D<0$ — корней нет','дискриминант'],
+['a','Корни квадратного уравнения',r`x_{1,2}=\frac{-b\pm\sqrt{D}}{2a}`,'$x_1,\\ x_2$ — корни, $D$ — дискриминант','корни формула'],
+['a','Теорема Виета',r`x_1+x_2=-\frac{b}{a},\quad x_1x_2=\frac{c}{a}`,'$x_1,\\ x_2$ — корни уравнения $ax^2+bx+c=0$','виет'],
+['a','Разложение на множители',r`ax^2+bx+c=a(x-x_1)(x-x_2)`,'$x_1,\\ x_2$ — корни трёхчлена','квадратный трехчлен'],
+['a','Свойства степеней',r`a^m\cdot a^n=a^{m+n},\ \frac{a^m}{a^n}=a^{m-n},\ (a^m)^n=a^{mn}`,'$a$ — основание, $m,\\ n$ — показатели','степень степени'],
+['a','Степени: ещё свойства',r`(ab)^n=a^nb^n,\ a^{-n}=\frac{1}{a^n},\ a^0=1`,'$a\\ne0$, $n$ — показатель','отрицательная степень нулевая'],
+['a','Свойства корней',r`\sqrt{ab}=\sqrt a\sqrt b,\ \sqrt{\frac ab}=\frac{\sqrt a}{\sqrt b},\ \sqrt[n]{a^m}=a^{\frac mn}`,'$a,\\ b\\ge0$, $n$ — показатель корня','квадратный корень'],
+['a','Основное логарифмическое тождество',r`a^{\log_a b}=b`,'$a>0,\\ a\\ne1$, $b>0$','логарифм'],
+['a','Логарифм произведения и частного',r`\log_a(bc)=\log_ab+\log_ac,\quad \log_a\frac bc=\log_ab-\log_ac`,'$a>0,\\ a\\ne1$, $b,\\ c>0$','логарифмы'],
+['a','Логарифм степени и смена основания',r`\log_a b^k=k\log_a b,\quad \log_ab=\frac{\log_cb}{\log_ca}`,'$k$ — показатель, $c$ — новое основание','логарифм'],
+['a','Арифметическая прогрессия',r`a_n=a_1+(n-1)d,\quad S_n=\frac{a_1+a_n}{2}\,n`,'$a_1$ — первый член, $d$ — разность, $n$ — номер, $S_n$ — сумма $n$ членов','прогрессия'],
+['a','Геометрическая прогрессия',r`b_n=b_1q^{n-1},\quad S_n=\frac{b_1(q^n-1)}{q-1}`,'$b_1$ — первый член, $q$ — знаменатель, $S_n$ — сумма $n$ членов','прогрессия'],
+['a','Бесконечно убывающая прогрессия',r`S=\frac{b_1}{1-q},\quad |q|<1`,'$b_1$ — первый член, $q$ — знаменатель','сумма прогрессии'],
+// Геометрия
+['g','Площадь треугольника',r`S=\frac12ah=\frac12ab\sin\gamma`,'$a,\\ b$ — стороны, $h$ — высота к $a$, $\\gamma$ — угол между $a$ и $b$','треугольник'],
+['g','Формула Герона',r`S=\sqrt{p(p-a)(p-b)(p-c)}`,'$a,\\ b,\\ c$ — стороны, $p=\\frac{a+b+c}{2}$ — полупериметр','треугольник площадь'],
+['g','Площадь квадрата',r`S=a^2`,'$a$ — сторона','квадрат'],
+['g','Площадь прямоугольника',r`S=ab`,'$a,\\ b$ — смежные стороны','прямоугольник'],
+['g','Площадь параллелограмма',r`S=ah`,'$a$ — сторона, $h$ — высота, проведённая к ней','параллелограмм'],
+['g','Площадь трапеции',r`S=\frac{a+b}{2}\,h`,'$a,\\ b$ — основания, $h$ — высота','трапеция'],
+['g','Площадь круга',r`S=\pi R^2`,'$R$ — радиус, $\\pi\\approx3{,}14$','круг'],
+['g','Длина окружности',r`C=2\pi R`,'$R$ — радиус','окружность'],
+['g','Теорема Пифагора',r`c^2=a^2+b^2`,'$a,\\ b$ — катеты, $c$ — гипотенуза','прямоугольный треугольник'],
+['g','Теорема синусов',r`\frac{a}{\sin\alpha}=\frac{b}{\sin\beta}=\frac{c}{\sin\gamma}=2R`,'$a,\\ b,\\ c$ — стороны, $\\alpha,\\ \\beta,\\ \\gamma$ — противолежащие углы, $R$ — радиус описанной окружности','синусов'],
+['g','Теорема косинусов',r`c^2=a^2+b^2-2ab\cos\gamma`,'$a,\\ b,\\ c$ — стороны, $\\gamma$ — угол между $a$ и $b$','косинусов'],
+['g','Объём куба и параллелепипеда',r`V=a^3,\quad V=abc`,'$a$ — ребро куба, $a,\\ b,\\ c$ — измерения параллелепипеда','куб параллелепипед'],
+['g','Объём цилиндра',r`V=\pi R^2h`,'$R$ — радиус основания, $h$ — высота','цилиндр'],
+['g','Объём шара',r`V=\frac43\pi R^3`,'$R$ — радиус шара','шар'],
+// Физика
+['p','Скорость и путь',r`v=\frac{s}{t}`,'$v$ — скорость, $s$ — путь, $t$ — время','кинематика равномерное движение'],
+['p','Ускорение',r`a=\frac{v-v_0}{t}`,'$a$ — ускорение, $v_0$ — начальная скорость, $v$ — конечная, $t$ — время','кинематика'],
+['p','Равноускоренное движение',r`v=v_0+at,\quad s=v_0t+\frac{at^2}{2}`,'$v_0$ — начальная скорость, $a$ — ускорение, $t$ — время, $s$ — путь','кинематика путь'],
+['p','Первый закон Ньютона',r`\vec F=0\ \Rightarrow\ \vec v=\mathrm{const}`,'$\\vec F$ — равнодействующая сил, $\\vec v$ — скорость тела','ньютон инерция'],
+['p','Второй закон Ньютона',r`\vec F=m\vec a`,'$F$ — сила, $m$ — масса, $a$ — ускорение','ньютон'],
+['p','Третий закон Ньютона',r`\vec F_1=-\vec F_2`,'$F_1,\\ F_2$ — силы взаимодействия двух тел','ньютон'],
+['p','Сила тяжести',r`F=mg`,'$m$ — масса, $g\\approx9{,}8\\ \\text{м/с}^2$ — ускорение свободного падения','вес тяжесть'],
+['p','Сила трения',r`F_{тр}=\mu N`,'$\\mu$ — коэффициент трения, $N$ — сила реакции опоры','трение'],
+['p','Сила упругости (закон Гука)',r`F=kx`,'$k$ — жёсткость, $x$ — удлинение пружины','гук пружина'],
+['p','Механическая работа',r`A=Fs\cos\alpha`,'$F$ — сила, $s$ — перемещение, $\\alpha$ — угол между ними','работа'],
+['p','Мощность',r`N=\frac{A}{t}=Fv`,'$A$ — работа, $t$ — время, $F$ — сила, $v$ — скорость','мощность'],
+['p','Кинетическая энергия',r`E_k=\frac{mv^2}{2}`,'$m$ — масса, $v$ — скорость','энергия'],
+['p','Потенциальная энергия',r`E_p=mgh`,'$m$ — масса, $g$ — ускорение свободного падения, $h$ — высота','энергия'],
+['p','Плотность',r`\rho=\frac{m}{V}`,'$\\rho$ — плотность, $m$ — масса, $V$ — объём','плотность'],
+['p','Давление',r`p=\frac{F}{S},\quad p=\rho gh`,'$F$ — сила, $S$ — площадь, $\\rho$ — плотность жидкости, $h$ — глубина','давление жидкости'],
+['p','Закон Ома для участка цепи',r`I=\frac{U}{R}`,'$I$ — сила тока, $U$ — напряжение, $R$ — сопротивление','закон ома'],
+['p','Мощность тока',r`P=UI=I^2R`,'$P$ — мощность, $U$ — напряжение, $I$ — сила тока, $R$ — сопротивление','электрическая мощность'],
+['p','Количество теплоты',r`Q=cm\Delta t`,'$c$ — удельная теплоёмкость, $m$ — масса, $\\Delta t$ — изменение температуры','нагревание тепло'],
+// Информатика
+['i','Единицы измерения информации',r`1\ \text{байт}=8\ \text{бит},\quad 1\ \text{Кбайт}=2^{10}\ \text{байт}`,'1 Мбайт = 1024 Кбайт, 1 Гбайт = 1024 Мбайт, 1 Тбайт = 1024 Гбайт','байт бит килобайт мегабайт'],
+['i','Формула Хартли',r`N=2^i`,'$N$ — количество возможных вариантов (мощность алфавита), $i$ — информация в битах на один символ','хартли алфавит'],
+['i','Информационный объём сообщения',r`I=K\cdot i`,'$I$ — объём сообщения, $K$ — количество символов, $i$ — бит на один символ','объем текста сообщения'],
+['i','Вероятность и количество информации',r`2^i=\frac1p,\quad p=\frac1N`,'$p$ — вероятность события, $i$ — количество информации в битах, $N$ — число равновероятных событий','вероятностный подход'],
+['i','Объём изображения',r`I=X\cdot Y\cdot i`,'$X,\ Y$ — размеры в пикселях, $i$ — глубина цвета (бит на пиксель)','растровая графика картинка'],
+['i','Количество цветов',r`N=2^i`,'$N$ — число цветов в палитре, $i$ — глубина цвета в битах','палитра цвет'],
+['i','Объём звукового файла',r`I=f\cdot t\cdot i\cdot k`,'$f$ — частота дискретизации (Гц), $t$ — время (с), $i$ — глубина кодирования (бит), $k$ — число каналов','звук аудио'],
+['i','Скорость передачи данных',r`I=v\cdot t`,'$I$ — объём данных, $v$ — скорость передачи, $t$ — время передачи','скорость интернета передача'],
+['i','Количество комбинаций',r`N=m^k`,'$m$ — число символов в алфавите, $k$ — длина кода или пароля','пароль кодовые комбинации'],
+['i','Перевод в десятичную систему',r`A_p=a_{n-1}p^{n-1}+\dots+a_1p+a_0`,'$p$ — основание системы счисления, $a_j$ — цифры числа, $n$ — количество цифр','системы счисления двоичная'],
+['i','Законы де Моргана',r`\overline{A\land B}=\bar A\lor\bar B,\quad \overline{A\lor B}=\bar A\land\bar B`,'$\\land$ — «И», $\\lor$ — «ИЛИ», черта сверху — «НЕ»','логика булева алгебра'],
+['i','Импликация через базовые операции',r`A\to B=\bar A\lor B`,'$A\\to B$ ложно только при $A=1,\\ B=0$','логика импликация']
+];
+const grid=document.getElementById('grid'),empty=document.getElementById('empty'),q=document.getElementById('q');
+let sub='all';
+D.forEach((d,i)=>{
+  const el=document.createElement('article');
+  el.className='glass p-5 flex flex-col gap-3';
+  el.dataset.s=d[0];
+  el.dataset.k=(d[1]+' '+S[d[0]]+' '+d[4]).toLowerCase().replace(/ё/g,'е');
+  el.innerHTML='<div class="flex items-start justify-between gap-3"><h2 class="font-bold leading-snug">'+d[1]+'</h2><span class="tag shrink-0">'+S[d[0]]+'</span></div>'
+   +'<div class="fbox" role="button" tabindex="0" title="Скопировать формулу" data-i="'+i+'">\\['+d[2]+'\\]</div>'
+   +'<p class="text-sm text-[color:var(--mut)] leading-relaxed">'+d[3]+'</p>'
+   +'<button class="cp self-start mt-auto" data-i="'+i+'">Копировать</button>';
+  grid.appendChild(el);
+});
+function filter(){
+  const t=q.value.trim().toLowerCase().replace(/ё/g,'е');let n=0;
+  grid.querySelectorAll('article').forEach(el=>{
+    const ok=(sub==='all'||el.dataset.s===sub)&&(!t||el.dataset.k.includes(t));
+    el.classList.toggle('hid',!ok);if(ok)n++;
+  });
+  empty.classList.toggle('hid',n>0);
+}
+q.addEventListener('input',filter);
+document.getElementById('tabs').addEventListener('click',e=>{
+  const b=e.target.closest('.tab');if(!b)return;
+  document.querySelectorAll('.tab').forEach(x=>x.classList.remove('on'));
+  b.classList.add('on');sub=b.dataset.s;filter();try{localStorage.setItem('tab',sub)}catch(e){}
+});
+try{const s=localStorage.getItem('tab');const b=s&&document.querySelector('.tab[data-s="'+s+'"]');if(b)b.click()}catch(e){}
+async function copy(text){
+  try{await navigator.clipboard.writeText(text);return true}catch(e){}
+  try{const t=document.createElement('textarea');t.value=text;t.readOnly=true;t.style.cssText='position:fixed;top:0;left:0;opacity:0;font-size:16px';document.body.appendChild(t);t.focus();t.select();t.setSelectionRange(0,99999);const ok=document.execCommand('copy');t.remove();return ok}catch(e){return false}
+}
+async function onCopy(i,card){
+  const ok=await copy(D[i][2]);
+  const b=card.querySelector('.cp');
+  b.textContent=ok?'Скопировано':'Не удалось скопировать';
+  b.classList.toggle('ok',ok);
+  setTimeout(()=>{b.textContent='Копировать';b.classList.remove('ok')},1500);
+}
+grid.addEventListener('click',e=>{
+  const t=e.target.closest('[data-i]');if(t)onCopy(+t.dataset.i,t.closest('article'));
+});
+grid.addEventListener('keydown',e=>{
+  if((e.key==='Enter'||e.key===' ')&&e.target.classList.contains('fbox')){e.preventDefault();onCopy(+e.target.dataset.i,e.target.closest('article'))}
+});
+</script>
+</body>
+</html>
